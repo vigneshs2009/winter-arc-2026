@@ -6,4 +6,4 @@ This program takes marks for five subjects and shows the total, average and grad
 How to run: python marks.py
 
 Credit: starter code from Claude (AI).
-I changed: I added the result display
+I changed: I added the result display.
