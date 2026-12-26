@@ -15,3 +15,9 @@ elif average >= 50:
     grade = "B"
 else:
     grade = "Fail"
+
+
+print("Name:", name)
+print("Total:", total)
+print("Average:", average)
+print("Grade:", grade)
